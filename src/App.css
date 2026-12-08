@@ -1,11 +1,12 @@
 * {
     padding: 0;
     margin: 0;
-
-    background-color: #F8EFE6;
-    font-family: 'Noto Serif', serif;
-
     box-sizing: border-box;
+}
+
+body {
+    background-color: #F9F2E8;
+    font-family: 'Noto Serif', serif;
 }
 
 .special-text {

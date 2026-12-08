@@ -55,13 +55,63 @@
 
 .footer {
     display: flex;
-    justify-content: center;
-    align-items: center;
     flex-direction: column;
-    gap: 40px;
-
+    align-items: center;
+    gap: 24px;
     width: 100%;
     padding: 0 clamp(0px, 3vw, 40px);
+}
+
+.footerBtnWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(16px, 4vw, 32px);
+    padding-bottom: 8px;
+}
+
+.navBtn {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+
+    font-family: inherit;
+    font-size: 28px;
+    line-height: 1;
+    color: #A36B21;
+
+    background: transparent;
+    border: 1.5px solid #B58950;
+    border-radius: 50%;
+    cursor: pointer;
+
+    transition: background-color 0.2s, color 0.2s, transform 0.1s;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+}
+
+.navBtn svg {
+    width: 45%;
+    height: 45%;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.navBtn,
+.navBtn svg {
+    background-color: transparent;
+}
+
+.pageCounter {
+    min-width: 4.5em;
+    text-align: center;
+    font-size: clamp(16px, 2.5vw, 20px);
+    letter-spacing: 0.15em;
+    color: #49241C;
 }
 
 .footerTitle {
@@ -83,4 +133,27 @@
 .footer-line {
     height: 1px;
     background-color: #B58950;
+}
+
+@media (hover: hover) {
+    .navBtn:hover:not(:disabled) {
+        background-color: #B58950;
+        color: #FBF2E8;
+    }
+}
+
+.navBtn:active:not(:disabled) {
+    transform: scale(0.92);
+    background-color: #B58950;
+    color: #FBF2E8;
+}
+
+.navBtn:focus-visible {
+    outline: 2px solid #49241C;
+    outline-offset: 3px;
+}
+
+.navBtn:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
 }

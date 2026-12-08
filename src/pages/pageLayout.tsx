@@ -36,9 +36,17 @@ function PageLayout({ children, footerText, currentPage, totalPages, onPrev, onN
 
 
                 <div className="footerBtnWrapper">
-                    <button onClick={onPrev} disabled={currentPage === 1}>prev</button>
-                    <span>{currentPage} / {totalPages}</span>
-                    <button onClick={onNext} disabled={currentPage === totalPages}>next</button>
+                    <button className="navBtn" onClick={onPrev} disabled={currentPage === 1}>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M15 5 L8 12 L15 19" />
+                        </svg>
+                    </button>
+                    <span className="pageCounter">{currentPage} / {totalPages}</span>
+                    <button className="navBtn" onClick={onNext} disabled={currentPage === totalPages}>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M9 5 L16 12 L9 19" />
+                        </svg>
+                    </button>
                 </div>
             </footer>
         </div>
