@@ -1,0 +1,29 @@
+* {
+    padding: 0;
+    margin: 0;
+
+    background-color: #F8EFE6;
+    font-family: 'Noto Serif', serif;
+
+    box-sizing: border-box;
+}
+
+.special-text {
+    color: #A36B21;
+    font-style: italic;
+}
+
+span {
+    color: #49241C;
+}
+
+h1 {
+    color: #49241C;
+}
+
+h2,
+h3,
+h4,
+h5 {
+    color: #4E2A22;
+}

@@ -1,0 +1,74 @@
+.firstPage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(20px, 3vw, 40px);
+    text-align: center;
+    color: #49241C;
+}
+
+.firstPage img {
+    display: block;
+    width: clamp(180px, 60vw, 660px);
+    height: auto;
+}
+
+.intro,
+.details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.intro {
+    gap: 16px;
+}
+
+.details {
+    gap: 36px;
+}
+
+.firstPage h1 {
+    font-size: clamp(32px, 5vw, 56px);
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.firstPage h2 {
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 400;
+}
+
+.eyebrow {
+    font-size: 18px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+}
+
+.subtitle {
+    font-style: italic;
+    font-size: clamp(22px, 3vw, 28px);
+}
+
+.tagline {
+    font-size: clamp(22px, 3vw, 28px);
+    font-style: italic;
+    color: #A36B21;
+    margin-top: 10px;
+}
+
+.lead {
+    font-size: clamp(24px, 3vw, 36px);
+}
+
+.firstPage hr {
+    width: 180px;
+    border: 0;
+    height: 1px;
+    background: #B3884F;
+}
+
+.date {
+    font-size: clamp(18px, 2vw, 24px);
+}
