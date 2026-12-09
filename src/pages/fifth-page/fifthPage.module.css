@@ -45,10 +45,6 @@
     gap: clamp(16px, 4vw, 28px);
 }
 
-.textWrapper p {
-    text-align: justify;
-}
-
 .midTextWrapper {
     display: flex;
     flex-direction: column;
@@ -66,7 +62,7 @@
 .midHeadingWrapper p,
 .midTextWrapper span,
 .midTextWrapper h4 {
-    font-size: clamp(15px, 1.4vw + 10px, 24px);
+    font-size: clamp(15px, 1.4vw + 10px, 20px);
 }
 
 .finalSentence {

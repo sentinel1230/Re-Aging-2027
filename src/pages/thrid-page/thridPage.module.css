@@ -60,14 +60,14 @@
 }
 
 .textWrapper h4 {
-    font-size: clamp(18px, 3vw, 36px);
+    font-size: clamp(18px, 3vw, 30px);
     font-weight: 400;
     margin-bottom: 12px;
 }
 
 .textWrapper p {
     color: #161311;
-    font-size: clamp(12px, 2vw, 22px);
+    font-size: clamp(12px, 2vw, 20px);
 }
 
 @media (max-width: 640px) {

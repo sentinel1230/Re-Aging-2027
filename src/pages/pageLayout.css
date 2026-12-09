@@ -129,6 +129,9 @@
     text-align: center;
     text-wrap: balance;
     font-size: inherit;
+
+    font-style: italic;
+    color: #A36B21;
 }
 
 .footer-line {
