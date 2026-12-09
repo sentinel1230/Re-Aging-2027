@@ -8,8 +8,6 @@ import ThirdPage from './pages/thrid-page/thridPage'
 import FourthPage from './pages/fourth-page/fourthPage'
 import FifthPage from './pages/fifth-page/fifthPage'
 
-import { useState } from 'react'
-
 const pages = [
   { Component: FirstPage, footerText: '' },
   { Component: SecondPage, footerText: 'The beginning of a new journey.' },
@@ -19,24 +17,14 @@ const pages = [
 ]
 
 function App() {
-
-  const [index, setIndex] = useState(0)
-
-  const goPrev = () => setIndex(i => Math.max(i - 1, 0))
-  const goNext = () => setIndex(i => Math.min(i + 1, pages.length - 1))
-
-  const { Component, footerText } = pages[index]
-
   return (
-    <PageLayout
-      footerText={footerText}
-      currentPage={index + 1}
-      totalPages={pages.length}
-      onPrev={goPrev}
-      onNext={goNext}
-    >
-      <Component />
-    </PageLayout>
+    <main className="document">
+      {pages.map(({ Component, footerText }, i) => (
+        <PageLayout key={i} footerText={footerText}>
+          <Component />
+        </PageLayout>
+      ))}
+    </main>
   )
 }
 
