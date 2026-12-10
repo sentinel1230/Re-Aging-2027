@@ -47,7 +47,7 @@
 
 .textWrapper p {
     color: #161311;
-    font-size: clamp(14px, 2vw, 20px);
+    font-size: clamp(15px, 1.4vw + 10px, 20px);
 }
 
 .imageWrapper {
