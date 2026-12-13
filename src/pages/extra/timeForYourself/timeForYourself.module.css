@@ -1,0 +1,129 @@
+.timeForYourselfPage {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(20px, 3vw, 32px);
+    color: #49241C;
+}
+
+.titleWrapper {
+    text-align: center;
+}
+
+.titleWrapper h1 {
+    font-size: clamp(24px, 4vw, 40px);
+    font-weight: 400;
+}
+
+.titleWrapper h2 {
+    font-size: clamp(18px, 2.5vw, 24px);
+    font-weight: 400;
+    font-style: italic;
+}
+
+.imageWrapper img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 1;
+    object-fit: cover;
+}
+
+.textWrapper p,
+.textBlock p,
+.practiceText p {
+    font-size: clamp(15px, 0.9vw + 11px, 18px);
+    line-height: 1.6;
+    color: #161311;
+}
+
+.textBlockWrapper {
+    display: table;
+    table-layout: fixed;
+    width: 100%;
+}
+
+.textBlock {
+    display: table-cell;
+    vertical-align: top;
+    padding: 0 clamp(12px, 2vw, 24px);
+}
+
+.textBlock:first-child {
+    padding-left: 0;
+}
+
+.textBlock:last-child {
+    padding-right: 0;
+}
+
+.line {
+    border: 0;
+    height: 1px;
+    background-color: #B58950;
+}
+
+.mainPracticeWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(20px, 3vw, 32px);
+}
+
+.practiceText {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.practiceText h2 {
+    font-size: clamp(20px, 2.5vw, 26px);
+    font-weight: 400;
+}
+
+.practiceText strong {
+    color: #49241C;
+}
+
+.lastWords {
+    max-width: 940px;
+    margin: 0 auto;
+    text-align: center;
+    font-style: italic;
+    font-size: clamp(14px, 0.8vw + 10px, 17px);
+}
+
+.practiceList {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.practiceList li {
+    font-size: clamp(15px, 0.9vw + 11px, 18px);
+    line-height: 1.5;
+    color: #161311;
+}
+
+.practiceList strong {
+    color: #49231A;
+}
+
+@media (max-width: 640px) {
+
+    .textBlockWrapper,
+    .textBlock {
+        display: block;
+    }
+
+    .textBlock {
+        padding: 0;
+    }
+
+    .textBlock+.textBlock {
+        margin-top: 12px;
+    }
+
+    .imageWrapper img {
+        aspect-ratio: 16 / 9;
+    }
+}
