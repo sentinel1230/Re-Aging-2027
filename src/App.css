@@ -36,3 +36,10 @@ h5 {
     gap: clamp(16px, 3vw, 32px);
     padding: clamp(8px, 3vw, 32px);
 }
+
+.backLink {
+    color: #49241C;
+    text-decoration: none;
+    text-align: left;
+    font-size: clamp(16px, 1.2vw + 12px, 20px);
+}

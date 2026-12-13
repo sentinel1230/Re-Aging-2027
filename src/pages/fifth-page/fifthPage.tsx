@@ -1,6 +1,7 @@
 
 import styles from "./fifthPage.module.css"
 import womanImage from '../../assets/photo_2026-12-02_22-30-00.jpg'
+import { extraPages } from "../extraPages"
 
 function FifthPage() {
   return (
@@ -55,6 +56,15 @@ function FifthPage() {
           <span>Re-Aging — не временный тренд, а осознанная инвестиция
             в своё здоровье, молодость и жизненную энергию.</span>
         </div>
+
+        <nav className={styles.infoWrapper} id="info">
+          <h2>Дополнительная информация</h2>
+          <div className={styles.infoRefWrapper}>
+            {extraPages.map(({slug, title}) => (
+              <a key={slug} href={`#/${slug}`}>{title}</a>
+            ))}
+          </div>
+        </nav>
       </div>
     </section>
   )
