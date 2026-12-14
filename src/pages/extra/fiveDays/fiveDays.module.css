@@ -1,0 +1,101 @@
+.fiveDaysPage {
+    display: flex;
+    flex-direction: column;
+
+    gap: clamp(20px, 4vw, 40px);
+    margin-bottom: clamp(20px, 8vw, 80px);
+}
+
+.titleWrapper {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+
+    gap: clamp(12px, 2vw, 18px);
+}
+
+.titleWrapper h1 {
+    font-size: clamp(28px, 4vw, 48px);
+    font-weight: 400;
+}
+
+.titleWrapper h2 {
+    font-size: clamp(20px, 3vw, 28px);
+    font-weight: 400;
+    font-style: italic;
+}
+
+.titleWrapper span {
+    font-size: clamp(16px, 0.8vw + 12px, 22px);
+}
+
+.titleWrapper p {
+    color: #231F1C;
+    font-size: clamp(16px, 0.8vw + 12px, 20px);
+}
+
+.textBlock {
+    display: flex;
+    flex-direction: column;
+
+    gap: clamp(6px, 1.5vw, 16px);
+}
+
+.textTitleWrapper {
+    text-align: center;
+}
+
+.textTitleWrapper h4 {
+    font-size: clamp(22px, 3vw, 32px);
+    font-weight: 100;
+}
+
+.textTitleWrapper span {
+    font-size: clamp(16px, 0.8vw + 12px, 22px);
+    font-style: italic;
+}
+
+.textWrapper {
+    display: flex;
+    flex-direction: column;
+
+    gap: clamp(4px, 1vw, 10px);
+}
+
+.textWrapper span {
+    font-size: clamp(14px, 0.8vw + 12px, 20px);
+}
+
+.costInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: clamp(4px, 1vw, 10px);
+}
+
+.costInfo h1 {
+    font-size: clamp(28px, 4vw, 48px);
+    font-weight: 400;
+}
+
+.costInfo span {
+    font-size: clamp(12px, 0.8vw + 12px, 18px);
+    font-style: italic;
+}
+
+.optionalExperience {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.optionalExperience span {
+    font-size: clamp(16px, 0.8vw + 12px, 22px);
+    margin-bottom: clamp(6px, 1.5vw, 12px);
+}
+
+.optionalExperience p {
+    color: #4B2A1F;
+    margin-bottom: clamp(2px, 1vw, 8px);
+}

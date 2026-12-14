@@ -1,0 +1,106 @@
+.aromaPage {
+    display: flex;
+    flex-direction: column;
+
+    gap: clamp(20px, 4vw, 40px);
+}
+
+.titleWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.titleWrapper h1 {
+    font-size: clamp(24px, 4vw, 40px);
+    font-weight: 400;
+}
+
+.titleWrapper h2 {
+    font-size: clamp(18px, 3vw, 26px);
+    font-weight: 400;
+    font-style: italic;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+
+    gap: clamp(20px, 4vw, 40px);
+}
+
+.textWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(20px, 3vw, 32px);
+}
+
+.textBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.textBlock h4 {
+    font-size: clamp(20px, 2.5vw, 26px);
+    font-weight: 400;
+}
+
+.textBlock span {
+    font-size: clamp(18px, 1.5vw, 22px);
+    font-style: italic;
+}
+
+.textBlock p {
+    margin-top: 10px;
+    font-size: clamp(16px, 1vw + 11px, 20px);
+    color: #181511;
+}
+
+.titleWrapper p {
+    margin-top: 20px;
+    text-align: center;
+
+    font-size: clamp(16px, 0.9vw + 11px, 20px);
+    color: #181511;
+}
+
+.imageWrapper {
+    position: relative;
+}
+
+.imageWrapper img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+.lastWords {
+    margin-top: clamp(28px, 4vw, 52px);
+    margin-bottom: clamp(28px, 4vw, 52px);
+
+    text-align: center;
+
+    font-size: clamp(16px, 1vw + 11px, 20px);
+    font-style: italic;
+
+    align-self: center;
+    max-width: 840px;
+}
+
+@media (max-width: 720px) {
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .imageWrapper {
+        order: -1;
+        width: min(420px, 100%);
+        aspect-ratio: 4 / 5;
+        margin: 0 auto;
+    }
+}

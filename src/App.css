@@ -42,4 +42,7 @@ h5 {
     text-decoration: none;
     text-align: left;
     font-size: clamp(16px, 1.2vw + 12px, 20px);
+
+    display: block;
+    margin-bottom: clamp(40px, 4vw, 80px);
 }

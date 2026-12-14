@@ -1,0 +1,106 @@
+.contactPage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.titleWrapper,
+.personal {
+    margin-bottom: clamp(60px, 8vw, 100px);
+}
+
+.titleWrapper h1 {
+    font-size: clamp(28px, 4vw, 48px);
+    font-weight: 400;
+}
+
+.titleWrapper h2 {
+    font-size: clamp(20px, 3vw, 28px);
+    font-weight: 400;
+    font-style: italic;
+}
+
+.content,
+.personal {
+    display: flex;
+    flex-direction: column;
+}
+
+.personal {
+    gap: clamp(16px, 4vw, 48px);
+}
+
+.personal h2,
+.media h2 {
+    font-size: clamp(24px, 3vw, 36px);
+    font-weight: normal;
+}
+
+.mediaGroup {
+    display: flex;
+    flex-direction: column;
+
+    gap: clamp(24px, 4vw, 48px);
+}
+
+.mediaGroup h4 {
+    font-size: clamp(16px, 3vw, 24px);
+    font-weight: 100;
+}
+
+.mediaGroup span {
+    font-size: clamp(16px, 3vw, 28px);
+}
+
+.email,
+.whatsApp {
+    display: flex;
+    flex-direction: column;
+
+    gap: clamp(6px, 1vw, 10px);
+}
+
+.media {
+    display: flex;
+    flex-direction: column;
+}
+
+.media h2 {
+    margin-bottom: clamp(12px, 1vw, 24px);
+}
+
+.media span {
+    display: block;
+    font-size: clamp(12px, 0.8vw + 12px, 22px);
+
+    margin-bottom: clamp(4px, 1vw, 8px);
+}
+
+.lastWords {
+    margin-bottom: clamp(60px, 8vw, 100px);
+    margin-top: clamp(60px, 8vw, 100px);
+}
+
+.lastWords span {
+    font-size: clamp(22px, 3vw, 32px);
+    color: #A77436;
+    font-style: italic;
+}
+
+.addInfo {
+    display: flex;
+    flex-direction: column;
+
+    gap: clamp(4px, 2vw, 8px);
+    margin-bottom: 80px
+}
+
+.addInfo span {
+    display: block;
+    font-size: clamp(12px, 0.8vw + 12px, 20px);
+}
+
+.addInfo span:last-child {
+    margin-top: 10px;
+}
