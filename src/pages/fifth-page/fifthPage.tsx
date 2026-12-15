@@ -35,7 +35,7 @@ function FifthPage() {
             <h4>Mind & Resilience</h4>
             <p>Ментальный баланс и укрепление внутренней устойчивости.</p>
           </div>
-          
+
           <div className={styles.midHeadingWrapper}>
             <h4>Body & Regeneration</h4>
             <p>Физическое восстановление и глубокое расслабление.</p>
@@ -57,9 +57,10 @@ function FifthPage() {
         </div>
 
         <nav className={styles.infoWrapper} id="info">
-          <h2>Дополнительная информация</h2>
+          <h2>Детали вашего
+            путешествия</h2>
           <div className={styles.infoRefWrapper}>
-            {extraPages.map(({slug, title}) => (
+            {extraPages.map(({ slug, title }) => (
               <a key={slug} href={`#/${slug}`}>{title}</a>
             ))}
           </div>
